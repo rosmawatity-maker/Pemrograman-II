@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="TokoJaya" default="default" basedir="." xmlns:fx="javafx:com.sun.javafx.tools.ant">
+    <description>Builds, tests, and runs the project TokoJaya.</description>
+    <import file="nbproject/build-impl.xml"/>
+
+    <target name="-check-javascript" description="Bypass Nashorn JavaScript Engine Error">
+        <echo message="Bypass pemeriksaan JavaScript... SUCCESS"/>
+    </target>
+</project>

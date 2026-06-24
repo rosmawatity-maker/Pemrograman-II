@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/MainApp.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/controller/LaporanController.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/style.css</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/controller/BarangController.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/controller/DashboardController.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/controller/LoginController.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/controller/HomeController.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/controller/CustomerController.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/controller/TransaksiController.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/nbproject/jfx-impl.xml</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/util/UserSession.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/model/DetailPenjualan.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/model/Penjualan.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/dao/PenjualanDAO.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/controller/UserController.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/build.xml</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/model/Barang.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/dao/BarangDAO.java</file>
+            <file>file:/C:/Users/HYPE%20AMD/OneDrive/Documents/OneDrive/Documents/NetBeansProjects/TokoJaya/src/tokojaya/dao/CustomerDAO.java</file>
+        </group>
+    </open-files>
+</project-private>

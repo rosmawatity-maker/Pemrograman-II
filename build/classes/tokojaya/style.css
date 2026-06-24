@@ -1,0 +1,238 @@
+/* ============================================================
+   TOKO BERKAH JAYA - Global Stylesheet
+   ✨ Soft Sage & Cream Theme
+   Palette:
+     Cream base    #faf7f2  /  #f3ede3
+     Warm white    #fffcf8
+     Sage green    #8aab8e  /  #6d9471  (accent utama)
+     Dusty brown   #b8956a  /  #a07d52  (accent sekunder)
+     Text gelap    #3d3530  /  #5c4f47  /  #8a7d75
+     Border lembut #e2d9cc  /  #cfc4b4
+     Hover lembut  #eee8de
+     Selected      #d4e5d6  (sage muda)
+   ============================================================ */
+
+/* ── TableView Styling ─────────────────────────────────────── */
+.table-view {
+    -fx-background-color: #fffcf8;
+    -fx-control-inner-background: #fffcf8;
+    -fx-border-color: #e2d9cc;
+    -fx-background-radius: 12;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f3ede3;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-text-fill: #8aab8e;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 8;
+    -fx-border-color: #e2d9cc;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #3d3530;
+    -fx-font-size: 13px;
+    -fx-padding: 10 8;
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+}
+
+.table-row-cell {
+    -fx-background-color: #fffcf8;
+    -fx-border-color: #ede6da;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #faf7f2;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #d4e5d6 !important;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #3a5c3d;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #eee8de;
+}
+
+/* ── ScrollBar ──────────────────────────────────────────────── */
+.scroll-bar {
+    -fx-background-color: #f3ede3;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #cfc4b4;
+    -fx-background-radius: 6;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #b8956a;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+
+/* ── DatePicker ─────────────────────────────────────────────── */
+.date-picker {
+    -fx-background-color: #fffcf8;
+    -fx-border-color: #cfc4b4;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.date-picker .text-field {
+    -fx-background-color: #fffcf8;
+    -fx-text-fill: #3d3530;
+    -fx-font-size: 13px;
+    -fx-padding: 8 10;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.date-picker .arrow-button .arrow {
+    -fx-background-color: #8aab8e;
+}
+
+/* ── ComboBox ───────────────────────────────────────────────── */
+.combo-box .list-cell {
+    -fx-background-color: #fffcf8;
+    -fx-text-fill: #3d3530;
+    -fx-padding: 8;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #fffcf8;
+    -fx-border-color: #cfc4b4;
+    -fx-effect: dropshadow(gaussian, rgba(141,120,100,0.15), 12, 0, 0, 4);
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: #eee8de;
+    -fx-text-fill: #3d3530;
+}
+
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: #d4e5d6;
+    -fx-text-fill: #3a5c3d;
+}
+
+/* ── Separator ──────────────────────────────────────────────── */
+.separator .line {
+    -fx-border-color: #e2d9cc;
+    -fx-border-width: 1 0 0 0;
+}
+
+/* ── Alert Dialogs ──────────────────────────────────────────── */
+.dialog-pane {
+    -fx-background-color: #fffcf8;
+    -fx-border-color: #e2d9cc;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #f3ede3;
+    -fx-background-radius: 14 14 0 0;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #3d3530;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .content.label {
+    -fx-text-fill: #5c4f47;
+    -fx-font-size: 13px;
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: #8aab8e;
+    -fx-text-fill: #fffcf8;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #6d9471;
+}
+
+/* ── Text Field & Password Field ────────────────────────────── */
+.text-field,
+.password-field {
+    -fx-background-color: #fffcf8;
+    -fx-text-fill: #3d3530;
+    -fx-prompt-text-fill: #b8a89a;
+    -fx-border-color: #cfc4b4;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 9 12;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: #8aab8e;
+    -fx-effect: dropshadow(gaussian, rgba(138,171,142,0.25), 8, 0, 0, 2);
+}
+
+/* ── Button base ────────────────────────────────────────────── */
+.button {
+    -fx-cursor: hand;
+}
+
+/* ── ToolTip ────────────────────────────────────────────────── */
+.tooltip {
+    -fx-background-color: #3d3530;
+    -fx-text-fill: #fffcf8;
+    -fx-background-radius: 6;
+    -fx-font-size: 12px;
+    -fx-padding: 5 10;
+}
+
+/* ── Progress Bar ───────────────────────────────────────────── */
+.progress-bar .track {
+    -fx-background-color: #e2d9cc;
+    -fx-background-radius: 4;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #8aab8e;
+    -fx-background-radius: 4;
+}
+
+/* ── CheckBox ───────────────────────────────────────────────── */
+.check-box .box {
+    -fx-background-color: #fffcf8;
+    -fx-border-color: #cfc4b4;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #8aab8e;
+    -fx-border-color: #6d9471;
+}
+
+.check-box .mark {
+    -fx-background-color: #fffcf8;
+}
+
+/* ── Label ──────────────────────────────────────────────────── */
+.label {
+    -fx-text-fill: #3d3530;
+}
