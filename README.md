@@ -1,6 +1,6 @@
 # Toko Berkah Jaya - Aplikasi Kasir dan Manajemen Penjualan
 
-Aplikasi desktop modern yang dirancang khusus untuk mendigitalisasi seluruh sistem operasional pada Toko Berkah Jaya. Dikembangkan dengan kombinasi antarmuka Java Swing yang bersih dan manajemen basis data SQL Server / MySQL yang terintegrasi, aplikasi ini mempermudah proses kasir, pengelolaan stok, hingga penyusunan laporan keuangan secara otomatis.
+Aplikasi desktop modern yang dirancang khusus untuk mendigitalisasi seluruh sistem operasional pada Toko Berkah Jaya. Dikembangkan dengan kombinasi antarmuka Java Swing yang bersih dan manajemen basis data MySQL yang terintegrasi, aplikasi ini mempermudah proses kasir, pengelolaan stok, hingga penyusunan laporan keuangan secara otomatis.
 
 ---
 
